@@ -96,5 +96,4 @@ The dashboard helps in understanding:
 
 ## 🔗 Author
 
-Your Name
 Krisha 
