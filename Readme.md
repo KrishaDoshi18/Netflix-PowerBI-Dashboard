@@ -74,7 +74,7 @@ The dashboard helps in understanding:
 
 ## 📷 Dashboard Preview
 
-(Add screenshots here)
+![Dashboard Screenshot](DB_SS.png)
 
 ---
 
